@@ -120,4 +120,4 @@ client.login(process.env.BOT_TOKEN);
 Distributed under the [MIT License](LICENSE).
 Official Jubbio documentation contents and assets belong to [Jubbio](https://jubbio.com).
 
-<!-- sync-activity: 2026-12-17T17:01:56Z (7600812f) -->
+<!-- sync-activity: 2026-12-18T17:03:29Z (608c8b74) -->
